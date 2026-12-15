@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Harbour — Spot the Difference</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <header id="title-bar">
+    <div id="title-block">
+      <h1>Lantern Harbour</h1>
+      <p id="title-sub">Spot the difference &middot; three hand-painted scenes</p>
+    </div>
+    <div id="level-pill">
+      <span id="level-number">Level 2 of 3</span>
+      <strong id="level-name">Lantern Market</strong>
+    </div>
+  </header>
+
+  <section id="hud" aria-label="Game status">
+    <div class="hud-cell" id="hud-score-cell">
+      <span class="hud-label">Score</span>
+      <strong id="hud-score">0</strong>
+    </div>
+    <div class="hud-cell" id="hud-remaining-cell">
+      <strong id="hud-remaining">6</strong>
+      <span id="hud-remaining-label">differences to find</span>
+      <div id="hud-pips" aria-hidden="true"></div>
+    </div>
+    <div class="hud-cell" id="hud-timer-cell">
+      <span class="hud-label">Time <strong id="hud-clock">2:30</strong></span>
+      <div id="hud-timer-track"><div id="hud-timer-bar"></div></div>
+      <span id="hud-streak"></span>
+    </div>
+  </section>
+
+  <section id="panels">
+    <figure class="panel-frame">
+      <figcaption class="panel-tag tag-original">Original</figcaption>
+      <canvas id="panel-left" width="600" height="450"></canvas>
+    </figure>
+    <div id="panel-divider" aria-hidden="true"><span>&#8646;</span></div>
+    <figure class="panel-frame">
+      <figcaption class="panel-tag tag-changed">Spot the changes</figcaption>
+      <canvas id="panel-right" width="600" height="450"></canvas>
+    </figure>
+    <div id="overlay" hidden>
+      <div id="overlay-card">
+        <h2 id="overlay-title">Lantern Harbour</h2>
+        <div id="overlay-stars" aria-hidden="true"></div>
+        <p id="overlay-text"></p>
+        <div id="overlay-levels"></div>
+        <div id="overlay-actions"></div>
+      </div>
+    </div>
+  </section>
+
+  <nav id="controls">
+    <button id="btn-hint" type="button">Hint <span id="hint-count">(3)</span> <kbd>H</kbd></button>
+    <button id="btn-pause" type="button">Pause <kbd>P</kbd></button>
+    <button id="btn-restart" type="button">Restart <kbd>R</kbd></button>
+    <button id="btn-sound" type="button">Sound on <kbd>M</kbd></button>
+    <button id="btn-menu" type="button">Scenes <kbd>Esc</kbd></button>
+    <span id="controls-note">Click either picture where they differ. A wrong click costs 5 seconds.</span>
+  </nav>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
